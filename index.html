@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doña Azucena | Stafford, VA - Authentic Salvadoran Pupuseria</title>
+<meta name="description" content="Pupuseria Doña Azucena serves authentic Salvadoran cuisine in Stafford, VA. Handmade pupusas, yuca frita, tilapia frita, chicharron. Dine-in, takeout, delivery.">
+<meta property="og:title" content="Doña Azucena | Authentic Salvadoran Pupuseria in Stafford, VA">
+<meta property="og:description" content="Handmade pupusas, tilapia frita, chicharron and more. A genuine taste of El Salvador. Dine-in, takeout, delivery.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.pexels.com/photos/2290070/pexels-photo-2290070.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<link rel="canonical" href="https://kalnyesgrowth.github.io/dona-azucena/">
+
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css2?family=bitter:wght@400;500;600;700&family=work-sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Pupuseria Doña Azucena",
+  "image": "https://images.pexels.com/photos/2290070/pexels-photo-2290070.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "60 Susa Dr",
+    "addressLocality": "Stafford",
+    "addressRegion": "VA",
+    "postalCode": "22554",
+    "addressCountry": "US"
+  },
+  "telephone": "+15406592731",
+  "url": "https://kalnyesgrowth.github.io/dona-azucena/",
+  "servesCuisine": ["Salvadoran"],
+  "priceRange": "$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "3.9",
+    "reviewCount": 475
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "11:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "10:00", "closes": "22:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "21:00"}
+  ]
+}
+</script>
+
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { overflow-x: hidden; max-width: 100vw; }
+
+:root {
+  --font-heading: 'Bitter', serif;
+  --font-body: 'Work Sans', sans-serif;
+  --azul: #2E5A88;
+  --azul-dark: #234570;
+  --maiz: #D4A843;
+  --maiz-light: #E4C06A;
+  --comal: #8B5E3C;
+  --comal-light: #A47850;
+  --curtido: #C75B3A;
+  --curtido-dark: #A84A2E;
+  --masa: #FAF3E8;
+  --carbon: #2C2418;
+  --carbon-light: #5A4A3A;
+  --humo: #6B5D4F;
+  --white: #FFFDF9;
+  --text-xs: 0.694rem;
+  --text-sm: 0.833rem;
+  --text-base: 1rem;
+  --text-lg: 1.200rem;
+  --text-xl: 1.440rem;
+  --text-2xl: 1.728rem;
+  --text-3xl: 2.074rem;
+  --text-4xl: 2.488rem;
+  --text-5xl: 2.986rem;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --section-pad: clamp(48px, 8vw, 96px);
+  --radius: 10px;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--carbon);
+  background: var(--masa);
+}
+
+h1, h2, h3, h4 { font-family: var(--font-heading); line-height: 1.15; color: var(--carbon); }
+h1 { font-size: clamp(2.2rem, 5vw, var(--text-5xl)); font-weight: 700; }
+h2 { font-size: clamp(1.6rem, 4vw, var(--text-4xl)); font-weight: 700; }
+h3 { font-size: clamp(1.2rem, 3vw, var(--text-3xl)); font-weight: 600; }
+h4 { font-size: var(--text-2xl); font-weight: 600; }
+
+.section-label {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--curtido);
+  margin-bottom: var(--space-md);
+}
+
+a { color: var(--curtido); text-decoration: none; transition: color 0.2s; }
+a:hover { color: var(--curtido-dark); }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--space-lg); }
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: transparent;
+  transition: background 0.3s;
+  padding: var(--space-md) 0;
+}
+nav.scrolled { background: rgba(44, 36, 24, 0.95); }
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-logo {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+}
+.nav-right { display: flex; align-items: center; gap: var(--space-lg); }
+.nav-phone {
+  color: var(--white);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nav-phone svg { width: 16px; height: 16px; fill: var(--maiz); }
+.nav-cta {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 2px solid var(--white);
+  color: var(--white);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.nav-cta:hover { background: var(--white); color: var(--carbon); }
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: var(--carbon);
+  background-image: url('poster.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.hero canvas {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to bottom, rgba(44,36,24,0.6) 0%, rgba(44,36,24,0.8) 100%);
+  z-index: 1;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 0 var(--space-lg);
+}
+.hero h1 { color: var(--white); margin-bottom: var(--space-md); }
+.hero-sub {
+  color: rgba(255,253,249,0.85);
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-xl);
+  font-weight: 400;
+}
+.hero .nav-cta {
+  padding: 14px 36px;
+  font-size: var(--text-base);
+  border-radius: var(--radius);
+}
+
+/* TRUST BAR */
+.trust-bar {
+  background: var(--carbon);
+  padding: var(--space-lg) 0;
+}
+.trust-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-xl);
+  flex-wrap: wrap;
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: rgba(250,243,232,0.9);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.trust-item svg { width: 20px; height: 20px; fill: var(--maiz); flex-shrink: 0; }
+.trust-sep { width: 1px; height: 24px; background: rgba(250,243,232,0.15); }
+
+/* MARQUEE */
+.marquee {
+  background: var(--curtido);
+  padding: var(--space-md) 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.marquee-track {
+  display: inline-flex;
+  animation: marquee-scroll 35s linear infinite;
+}
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 0 var(--space-xl);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.marquee-dot { width: 6px; height: 6px; background: var(--maiz); border-radius: 50%; }
+@keyframes marquee-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+/* COMAL DIVIDER */
+.comal-divider {
+  width: 100%;
+  height: 40px;
+  display: block;
+}
+.comal-divider-up { transform: scaleY(-1); }
+
+/* SECTIONS */
+.section { padding: var(--section-pad) 0; }
+.section-masa { background: var(--masa); }
+.section-white { background: var(--white); }
+.section-header { text-align: center; margin-bottom: var(--space-2xl); }
+.section-header h2 { margin-bottom: var(--space-md); }
+.section-header p { max-width: 600px; margin: 0 auto; color: var(--humo); }
+
+/* SIGNATURE DISHES */
+.dishes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+}
+.dish-card {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 1;
+  cursor: pointer;
+}
+.dish-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.dish-card:hover img { transform: scale(1.05); }
+.dish-info {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: var(--space-lg) var(--space-md);
+  background: linear-gradient(to top, rgba(44,36,24,0.85) 0%, transparent 100%);
+  color: var(--white);
+}
+.dish-info h3 { font-size: var(--text-lg); color: var(--white); margin-bottom: 4px; }
+.dish-info span { font-size: var(--text-sm); color: var(--maiz-light); font-weight: 600; }
+
+/* MENU */
+.menu-tabs {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-xl);
+}
+.menu-tab {
+  padding: 10px 20px;
+  border: 2px solid var(--comal);
+  background: transparent;
+  border-radius: 100px;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--comal);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.menu-tab.active, .menu-tab:hover {
+  background: var(--curtido);
+  border-color: var(--curtido);
+  color: var(--white);
+}
+.menu-panel { display: none; }
+.menu-panel.active { display: block; }
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md) var(--space-2xl);
+}
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid rgba(44,36,24,0.08);
+}
+.menu-item-info { flex: 1; padding-right: var(--space-md); }
+.menu-item-name {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: var(--text-lg);
+  margin-bottom: 4px;
+}
+.menu-item-desc {
+  font-size: var(--text-sm);
+  color: var(--humo);
+  line-height: 1.5;
+}
+.menu-item-price {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--curtido);
+  font-size: var(--text-lg);
+  white-space: nowrap;
+}
+
+/* ABOUT */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: center;
+}
+.about-img img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+/* PROCESS TIMELINE */
+.timeline {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(139,94,60,0.2);
+}
+.timeline-line {
+  position: absolute;
+  left: 24px;
+  top: 0;
+  width: 2px;
+  height: 0;
+  background: var(--curtido);
+  transition: height 0.1s;
+}
+.timeline-step {
+  position: relative;
+  padding: 0 0 var(--space-xl) 64px;
+}
+.timeline-step:last-child { padding-bottom: 0; }
+.timeline-dot {
+  position: absolute;
+  left: 15px;
+  top: 4px;
+  width: 20px;
+  height: 20px;
+  background: rgba(139,94,60,0.2);
+  border: 3px solid var(--curtido);
+  border-radius: 50%;
+  transition: background 0.3s;
+}
+.timeline-step.active .timeline-dot { background: var(--curtido); }
+.timeline-step h4 { font-size: var(--text-xl); margin-bottom: var(--space-xs); }
+.timeline-step p { color: var(--humo); }
+
+/* GALLERY */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+.gallery-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  transition: transform 0.3s;
+}
+.gallery-grid img:hover { transform: scale(1.02); }
+
+/* REVIEWS */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+.review-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+  border-left: 3px solid var(--maiz);
+  box-shadow: 0 2px 16px rgba(44,36,24,0.06);
+}
+.review-stars { display: flex; gap: 2px; margin-bottom: var(--space-sm); }
+.review-stars svg { width: 16px; height: 16px; fill: var(--maiz); }
+.review-text {
+  font-size: var(--text-base);
+  color: var(--carbon);
+  margin-bottom: var(--space-md);
+  line-height: 1.6;
+  font-style: italic;
+}
+.review-author {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--humo);
+  font-size: var(--text-sm);
+}
+.review-source { font-size: var(--text-xs); color: var(--humo); opacity: 0.7; }
+.review-cta {
+  text-align: center;
+  padding: var(--space-lg);
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 16px rgba(44,36,24,0.06);
+}
+.review-cta p { margin-bottom: var(--space-md); color: var(--humo); }
+.btn-curtido {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--curtido);
+  color: var(--white);
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.btn-curtido:hover { background: var(--curtido-dark); color: var(--white); }
+
+/* HOURS & LOCATION */
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+}
+.hours-table { width: 100%; border-collapse: collapse; }
+.hours-table tr { border-bottom: 1px solid rgba(44,36,24,0.08); }
+.hours-table td { padding: 12px 0; }
+.hours-table td:last-child { text-align: right; font-weight: 600; }
+.hours-table tr.today td { color: var(--curtido); font-weight: 700; }
+.location-map iframe { border-radius: var(--radius); width: 100%; height: 300px; border: none; }
+.location-info { margin-top: var(--space-lg); }
+.location-info a { display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm); }
+.location-info svg { width: 18px; height: 18px; fill: var(--curtido); flex-shrink: 0; }
+
+/* FAQ */
+.faq-list { max-width: 800px; margin: 0 auto; }
+details { border-bottom: 1px solid rgba(44,36,24,0.1); padding: var(--space-md) 0; }
+summary {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: var(--text-lg);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--carbon);
+}
+summary::after { content: '+'; font-size: var(--text-2xl); color: var(--curtido); font-weight: 300; }
+details[open] summary::after { content: '\2212'; }
+details p { padding: var(--space-md) 0 var(--space-sm); color: var(--humo); line-height: 1.7; }
+
+/* CTA BANNER */
+.cta-banner {
+  background: var(--carbon);
+  padding: var(--space-3xl) 0;
+  text-align: center;
+}
+.cta-banner h2 { color: var(--white); margin-bottom: var(--space-md); }
+.cta-banner p { color: rgba(250,243,232,0.8); margin-bottom: var(--space-xl); max-width: 500px; margin-left: auto; margin-right: auto; }
+.cta-banner .cta-actions { display: flex; justify-content: center; gap: var(--space-md); flex-wrap: wrap; }
+.cta-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 14px 32px;
+  background: var(--curtido);
+  color: var(--white);
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.cta-phone:hover { background: var(--curtido-dark); color: var(--white); }
+.cta-phone svg { width: 20px; height: 20px; fill: var(--white); }
+.cta-directions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 14px 32px;
+  border: 2px solid var(--white);
+  color: var(--white);
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: var(--text-base);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.cta-directions:hover { background: var(--white); color: var(--carbon); }
+.cta-directions svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* FOOTER */
+footer {
+  background: #1c1008;
+  color: rgba(250,243,232,0.8);
+  padding: var(--space-2xl) 0 var(--space-lg);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--space-2xl);
+  margin-bottom: var(--space-xl);
+}
+.footer-brand {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  color: var(--white);
+  margin-bottom: var(--space-md);
+}
+footer h4 { color: var(--white); font-size: var(--text-base); margin-bottom: var(--space-md); }
+footer p, footer a { font-size: var(--text-sm); color: rgba(250,243,232,0.7); line-height: 1.8; }
+footer a:hover { color: var(--maiz); }
+.footer-bottom {
+  border-top: 1px solid rgba(250,243,232,0.1);
+  padding-top: var(--space-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--text-xs);
+  color: rgba(250,243,232,0.4);
+}
+
+/* MOBILE STICKY */
+.mobile-sticky {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 90;
+  padding: 12px 16px;
+  gap: 10px;
+  background: var(--carbon);
+  box-shadow: 0 -2px 16px rgba(0,0,0,0.2);
+}
+.mobile-sticky a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: var(--text-sm);
+  text-decoration: none;
+}
+.mobile-sticky .sticky-call { background: var(--curtido); color: var(--white); }
+.mobile-sticky .sticky-dir { background: var(--azul); color: var(--white); }
+.mobile-sticky svg { width: 18px; height: 18px; fill: var(--white); }
+
+/* LANGUAGE TOGGLE */
+.lang-toggle {
+  position: fixed;
+  bottom: 80px;
+  right: 16px;
+  z-index: 95;
+  background: var(--carbon);
+  color: var(--white);
+  border: 2px solid var(--maiz);
+  border-radius: 100px;
+  padding: 8px 16px;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.lang-toggle:hover { background: var(--maiz); color: var(--carbon); }
+
+/* POPUPS */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(44,36,24,0.7);
+  z-index: 200;
+  align-items: center;
+  justify-content: center;
+}
+.popup-overlay.active { display: flex; }
+.popup {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: var(--space-xl);
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+}
+.popup-close {
+  position: absolute;
+  top: 12px; right: 12px;
+  background: none;
+  border: none;
+  font-size: var(--text-2xl);
+  color: var(--humo);
+  cursor: pointer;
+}
+.popup h3 { margin-bottom: var(--space-md); }
+.popup p { margin-bottom: var(--space-lg); color: var(--humo); }
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .dishes-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  h1 { font-size: var(--text-3xl); }
+  h2 { font-size: var(--text-2xl); }
+  h3 { font-size: var(--text-xl); }
+  body { font-size: 15px; padding-bottom: 72px; }
+  .mobile-sticky { display: flex; }
+  .nav-phone { display: none; }
+  .nav-cta { padding: 8px 16px; font-size: var(--text-xs); }
+  .dishes-grid { grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+  .menu-grid { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-img img { height: 280px; }
+  .location-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid img { height: 200px; }
+  .footer-grid { grid-template-columns: 1fr; gap: var(--space-xl); }
+  .footer-bottom { flex-direction: column; gap: var(--space-md); text-align: center; }
+  .lang-toggle { bottom: 80px; right: 12px; }
+  .trust-items { gap: var(--space-md); }
+  .trust-sep { display: none; }
+  .cta-banner .cta-actions { flex-direction: column; align-items: center; }
+}
+@media (max-width: 480px) {
+  .dishes-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .menu-tab { padding: 8px 14px; font-size: var(--text-xs); }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">Doña Azucena</a>
+    <div class="nav-right">
+      <a href="tel:+15406592731" class="nav-phone">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.02l-2.2 2.19z"/></svg>
+        (540) 659-2731
+      </a>
+      <a href="tel:+15406592731" class="nav-cta" data-en="Order Now" data-es="Ordenar">Order Now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Doña Azucena</h1>
+    <p class="hero-sub" data-en="Authentic Salvadoran cuisine in Stafford, VA. A genuine taste of El Salvador." data-es="Cocina salvadorena autentica en Stafford, VA. Un genuino sabor de El Salvador.">Authentic Salvadoran cuisine in Stafford, VA. A genuine taste of El Salvador.</p>
+    <a href="tel:+15406592731" class="nav-cta" data-en="Call to Order" data-es="Llamar para Ordenar">Call to Order</a>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-items">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span data-en="3.9 Google (475 Reviews)" data-es="3.9 Google (475 Resenas)">3.9 Google (475 Reviews)</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 019.5 9 2.5 2.5 0 0112 6.5 2.5 2.5 0 0114.5 9a2.5 2.5 0 01-2.5 2.5z"/></svg>
+        <span data-en="7+ Locations" data-es="7+ Ubicaciones">7+ Locations</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        <span data-en="Authentic Salvadoran" data-es="Autentico Salvadoreno">Authentic Salvadoran</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M8.1 13.34l2.83-2.83L3.91 3.5a4 4 0 000 5.66l4.19 4.18zm6.78-1.81c1.53.71 3.68.21 5.27-1.38 1.91-1.91 2.28-4.65.81-6.12-1.46-1.46-4.2-1.1-6.12.81-1.59 1.59-2.09 3.74-1.38 5.27L3.7 19.87l1.41 1.41L12 14.41l6.88 6.88 1.41-1.41L13.41 13l1.47-1.47z"/></svg>
+        <span data-en="Dine-In / Takeout / Delivery" data-es="Comer Aqui / Para Llevar / Entrega">Dine-In / Takeout / Delivery</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item"><span class="marquee-dot"></span> Pupusas</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Yuca Frita</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Tilapia Frita</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Chicharron</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Tamales</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Horchata</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Nuegados</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Plantanos Fritos</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Pupusas</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Yuca Frita</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Tilapia Frita</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Chicharron</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Tamales</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Horchata</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Nuegados</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Plantanos Fritos</span>
+  </div>
+</div>
+
+<!-- SIGNATURE DISHES -->
+<section class="section section-masa" id="dishes">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="From Our Comal" data-es="De Nuestro Comal">From Our Comal</p>
+      <h2 data-en="Signature Dishes" data-es="Platos Estrella">Signature Dishes</h2>
+      <p data-en="Handmade every day with fresh ingredients, the way it's done in El Salvador." data-es="Hechos a mano cada dia con ingredientes frescos, como se hace en El Salvador.">Handmade every day with fresh ingredients, the way it's done in El Salvador.</p>
+    </div>
+    <div class="dishes-grid">
+      <div class="dish-card">
+        <img src="https://images.pexels.com/photos/5836362/pexels-photo-5836362.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pupusas Revueltas" loading="lazy">
+        <div class="dish-info">
+          <h3>Pupusas Revueltas</h3>
+          <span data-en="From $1.50" data-es="Desde $1.50">From $1.50</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="https://images.pexels.com/photos/1893556/pexels-photo-1893556.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Yuca Frita" loading="lazy">
+        <div class="dish-info">
+          <h3>Yuca Frita</h3>
+          <span data-en="Ask" data-es="Consultar">Ask</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="https://images.pexels.com/photos/3763847/pexels-photo-3763847.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tilapia Frita" loading="lazy">
+        <div class="dish-info">
+          <h3>Tilapia Frita</h3>
+          <span>$10.00</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="https://images.pexels.com/photos/6210747/pexels-photo-6210747.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Chicharron" loading="lazy">
+        <div class="dish-info">
+          <h3>Chicharron</h3>
+          <span>$3.00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMAL DIVIDER -->
+<svg class="comal-divider" viewBox="0 0 1440 40" preserveAspectRatio="none" fill="var(--white)">
+  <path d="M0,40 C360,0 1080,0 1440,40 L1440,40 L0,40 Z"/>
+</svg>
+
+<!-- FULL MENU -->
+<section class="section section-white" id="menu">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="Our Menu" data-es="Nuestro Menu">Our Menu</p>
+      <h2 data-en="A Genuine Taste of El Salvador" data-es="Un Genuino Sabor de El Salvador">A Genuine Taste of El Salvador</h2>
+    </div>
+    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <button class="menu-tab active" role="tab" aria-selected="true" data-tab="pupusas" data-en="Pupusas" data-es="Pupusas">Pupusas</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-tab="platos" data-en="Platos Tipicos" data-es="Platos Tipicos">Platos Tipicos</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-tab="antojitos" data-en="Antojitos" data-es="Antojitos">Antojitos</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-tab="bebidas" data-en="Bebidas" data-es="Bebidas">Bebidas</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-tab="postres" data-en="Postres" data-es="Postres">Postres</button>
+    </div>
+
+    <div class="menu-panel active" id="pupusas">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pupusa Revuelta</div>
+            <div class="menu-item-desc" data-en="Mixed filling: pork, beans, and cheese" data-es="Relleno mixto: chicharron, frijoles y queso">Mixed filling: pork, beans, and cheese</div>
+          </div>
+          <div class="menu-item-price">$2.00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pupusa de Queso</div>
+            <div class="menu-item-desc" data-en="Filled with melted cheese" data-es="Rellena de queso derretido">Filled with melted cheese</div>
+          </div>
+          <div class="menu-item-price">$1.50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pupusa de Frijol</div>
+            <div class="menu-item-desc" data-en="Filled with refried beans" data-es="Rellena de frijoles refritos">Filled with refried beans</div>
+          </div>
+          <div class="menu-item-price">$1.50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pupusa de Chicharron</div>
+            <div class="menu-item-desc" data-en="Filled with seasoned ground pork" data-es="Rellena de chicharron molido">Filled with seasoned ground pork</div>
+          </div>
+          <div class="menu-item-price">$2.00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pupusa de Loroco</div>
+            <div class="menu-item-desc" data-en="Filled with loroco flower and cheese" data-es="Rellena de loroco y queso">Filled with loroco flower and cheese</div>
+          </div>
+          <div class="menu-item-price">$2.00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pupusa de Jalapeño</div>
+            <div class="menu-item-desc" data-en="Filled with jalapeño and cheese" data-es="Rellena de jalapeño y queso">Filled with jalapeño and cheese</div>
+          </div>
+          <div class="menu-item-price">$2.00</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="platos">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tilapia Frita</div>
+            <div class="menu-item-desc" data-en="Whole fried tilapia served with rice, salad, and tortillas" data-es="Tilapia frita entera servida con arroz, ensalada y tortillas">Whole fried tilapia served with rice, salad, and tortillas</div>
+          </div>
+          <div class="menu-item-price">$10.00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pechuga de Pollo Encebollada</div>
+            <div class="menu-item-desc" data-en="Grilled chicken breast with sauteed onions" data-es="Pechuga de pollo a la plancha con cebollas salteadas">Grilled chicken breast with sauteed onions</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Carne Asada</div>
+            <div class="menu-item-desc" data-en="Grilled beef with rice, beans, salad, and tortillas" data-es="Carne asada con arroz, frijoles, ensalada y tortillas">Grilled beef with rice, beans, salad, and tortillas</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Huevos Rancheros</div>
+            <div class="menu-item-desc" data-en="Ranch-style eggs with beans, plantains, and tortillas" data-es="Huevos rancheros con frijoles, platanos y tortillas">Ranch-style eggs with beans, plantains, and tortillas</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Lengua en Salsa</div>
+            <div class="menu-item-desc" data-en="Beef tongue in house sauce" data-es="Lengua de res en salsa de la casa">Beef tongue in house sauce</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Chicharron con Yuca</div>
+            <div class="menu-item-desc" data-en="Fried pork with yuca, curtido, and salsa" data-es="Chicharron con yuca, curtido y salsa">Fried pork with yuca, curtido, and salsa</div>
+          </div>
+          <div class="menu-item-price">$3.00</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="antojitos">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pasteles de Carne</div>
+            <div class="menu-item-desc" data-en="Salvadoran meat turnovers" data-es="Empanadas salvadorenas de carne">Salvadoran meat turnovers</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tamales</div>
+            <div class="menu-item-desc" data-en="Traditional Salvadoran tamales wrapped in banana leaf" data-es="Tamales salvadorenos tradicionales envueltos en hoja de platano">Traditional Salvadoran tamales wrapped in banana leaf</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Plantanos Fritos</div>
+            <div class="menu-item-desc" data-en="Fried sweet plantains with cream" data-es="Platanos fritos con crema">Fried sweet plantains with cream</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tacos</div>
+            <div class="menu-item-desc" data-en="Salvadoran-style fried tacos" data-es="Tacos fritos estilo salvadoreno">Salvadoran-style fried tacos</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Yuca Frita</div>
+            <div class="menu-item-desc" data-en="Fried cassava with curtido and chicharron" data-es="Yuca frita con curtido y chicharron">Fried cassava with curtido and chicharron</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Quesadilla Salvadoreña</div>
+            <div class="menu-item-desc" data-en="Sweet cheese bread, a Salvadoran classic" data-es="Pan dulce de queso, un clasico salvadoreno">Sweet cheese bread, a Salvadoran classic</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="bebidas">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Horchata</div>
+            <div class="menu-item-desc" data-en="Traditional Salvadoran morro seed drink" data-es="Bebida tradicional salvadorena de semilla de morro">Traditional Salvadoran morro seed drink</div>
+          </div>
+          <div class="menu-item-price">$1.60</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tamarindo</div>
+            <div class="menu-item-desc" data-en="Sweet and tangy tamarind juice" data-es="Jugo dulce y acido de tamarindo">Sweet and tangy tamarind juice</div>
+          </div>
+          <div class="menu-item-price">$1.60</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Ensalada (drink)</div>
+            <div class="menu-item-desc" data-en="Salvadoran fruit punch with chopped fruit" data-es="Ponche de frutas salvadoreno con fruta picada">Salvadoran fruit punch with chopped fruit</div>
+          </div>
+          <div class="menu-item-price">$1.60</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Chilate</div>
+            <div class="menu-item-desc" data-en="Traditional warm corn-based drink" data-es="Bebida tibia tradicional a base de maiz">Traditional warm corn-based drink</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="postres">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Nuegados con Chilate</div>
+            <div class="menu-item-desc" data-en="Fried dough balls served with warm chilate" data-es="Bolitas de masa frita servidas con chilate caliente">Fried dough balls served with warm chilate</div>
+          </div>
+          <div class="menu-item-price">$3.25</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Budin de Pan</div>
+            <div class="menu-item-desc" data-en="Salvadoran bread pudding" data-es="Pudin de pan salvadoreno">Salvadoran bread pudding</div>
+          </div>
+          <div class="menu-item-price">$1.25</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Plantanos con Crema</div>
+            <div class="menu-item-desc" data-en="Sweet fried plantains with Salvadoran cream" data-es="Platanos dulces fritos con crema salvadorena">Sweet fried plantains with Salvadoran cream</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMAL DIVIDER UP -->
+<svg class="comal-divider comal-divider-up" viewBox="0 0 1440 40" preserveAspectRatio="none" fill="var(--white)">
+  <path d="M0,40 C360,0 1080,0 1440,40 L1440,40 L0,40 Z"/>
+</svg>
+
+<!-- ABOUT -->
+<section class="section section-masa" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <p class="section-label" data-en="Our Story" data-es="Nuestra Historia">Our Story</p>
+        <h2 data-en="A Family Recipe, Served Fresh" data-es="Una Receta Familiar, Servida Fresca">A Family Recipe, Served Fresh</h2>
+        <p style="margin:var(--space-lg) 0; color:var(--humo)" data-en="Doña Azucena started with a simple mission: bring the authentic flavors of El Salvador to every community we serve. What began as a single pupuseria has grown into seven locations across Virginia and Maryland, but the heart of every dish stays the same." data-es="Doña Azucena comenzo con una mision simple: llevar los sabores autenticos de El Salvador a cada comunidad que servimos. Lo que comenzo como una sola pupuseria ha crecido a siete ubicaciones en Virginia y Maryland, pero el corazon de cada plato sigue siendo el mismo.">Doña Azucena started with a simple mission: bring the authentic flavors of El Salvador to every community we serve. What began as a single pupuseria has grown into seven locations across Virginia and Maryland, but the heart of every dish stays the same.</p>
+        <p style="margin-bottom:var(--space-lg); color:var(--humo)" data-en="Every pupusa is handmade to order on a hot comal. Every batch of curtido is prepared fresh. Every plate of tilapia frita, chicharron, and yuca comes out exactly the way it would in a Salvadoran home kitchen. No shortcuts, no frozen ingredients, no compromises." data-es="Cada pupusa se hace a mano al momento en un comal caliente. Cada tanda de curtido se prepara fresco. Cada plato de tilapia frita, chicharron y yuca sale exactamente como lo harian en una cocina casera salvadorena. Sin atajos, sin ingredientes congelados, sin compromisos.">Every pupusa is handmade to order on a hot comal. Every batch of curtido is prepared fresh. Every plate of tilapia frita, chicharron, and yuca comes out exactly the way it would in a Salvadoran home kitchen. No shortcuts, no frozen ingredients, no compromises.</p>
+        <p style="color:var(--humo)" data-en="Our Stafford location is the only Salvadoran restaurant in town. We serve the local community with the same warmth and generosity that Doña Azucena herself would offer at her own table." data-es="Nuestra ubicacion en Stafford es el unico restaurante salvadoreno en la ciudad. Servimos a la comunidad local con la misma calidez y generosidad que la propia Doña Azucena ofreceria en su mesa.">Our Stafford location is the only Salvadoran restaurant in town. We serve the local community with the same warmth and generosity that Doña Azucena herself would offer at her own table.</p>
+      </div>
+      <div class="about-img">
+        <img src="https://images.pexels.com/photos/2290070/pexels-photo-2290070.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Warm restaurant interior" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section section-white" id="process">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="How It Works" data-es="Como Funciona">How It Works</p>
+      <h2 data-en="Your Visit" data-es="Su Visita">Your Visit</h2>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="timeline-line"></div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <h4 data-en="Walk In or Call Ahead" data-es="Visite o Llame">Walk In or Call Ahead</h4>
+        <p data-en="Stop by 60 Susa Dr in Stafford or call (540) 659-2731 to place a takeout or delivery order. Walk-ins always welcome." data-es="Pase por 60 Susa Dr en Stafford o llame al (540) 659-2731 para hacer un pedido para llevar o entrega. Siempre bienvenidos sin reservacion.">Stop by 60 Susa Dr in Stafford or call (540) 659-2731 to place a takeout or delivery order. Walk-ins always welcome.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <h4 data-en="Pick Your Pupusas" data-es="Elija Sus Pupusas">Pick Your Pupusas</h4>
+        <p data-en="Choose from revuelta, queso, frijol, chicharron, loroco, jalapeño, and more. Or try our full menu of Salvadoran classics." data-es="Elija entre revuelta, queso, frijol, chicharron, loroco, jalapeño y mas. O pruebe nuestro menu completo de clasicos salvadorenos.">Choose from revuelta, queso, frijol, chicharron, loroco, jalapeño, and more. Or try our full menu of Salvadoran classics.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <h4 data-en="Made Fresh on the Comal" data-es="Hecho Fresco en el Comal">Made Fresh on the Comal</h4>
+        <p data-en="Every pupusa is handmade and cooked to order on a hot comal. Fresh curtido and salsa roja on the side." data-es="Cada pupusa se hace a mano y se cocina al momento en un comal caliente. Curtido fresco y salsa roja al lado.">Every pupusa is handmade and cooked to order on a hot comal. Fresh curtido and salsa roja on the side.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <h4 data-en="Enjoy" data-es="Disfrute">Enjoy</h4>
+        <p data-en="Sit down with your family, grab a horchata, and enjoy a genuine taste of El Salvador right here in Stafford." data-es="Sientese con su familia, tome una horchata, y disfrute de un genuino sabor de El Salvador aqui en Stafford.">Sit down with your family, grab a horchata, and enjoy a genuine taste of El Salvador right here in Stafford.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section section-masa" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="Gallery" data-es="Galeria">Gallery</p>
+      <h2 data-en="A Look Inside" data-es="Un Vistazo">A Look Inside</h2>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.pexels.com/photos/4551832/pexels-photo-4551832.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Latin food close-up" loading="lazy">
+      <img src="https://images.pexels.com/photos/2641886/pexels-photo-2641886.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Restaurant ambiance" loading="lazy">
+      <img src="https://images.pexels.com/photos/3338681/pexels-photo-3338681.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Fried food plate" loading="lazy">
+      <img src="https://images.pexels.com/photos/3186654/pexels-photo-3186654.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Colorful Latin dishes" loading="lazy">
+      <img src="https://images.pexels.com/photos/5908226/pexels-photo-5908226.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Food preparation" loading="lazy">
+      <img src="https://images.pexels.com/photos/3928854/pexels-photo-3928854.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Grilled meats" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section section-white" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="What People Say" data-es="Lo Que Dicen">What People Say</p>
+      <h2 data-en="Real Reviews" data-es="Resenas Reales">Real Reviews</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="This is the only place I'll go to for pupusas. They are always fresh, delicious, and filling." data-es="Este es el unico lugar al que voy por pupusas. Siempre estan frescas, deliciosas y llenadores.">"This is the only place I'll go to for pupusas. They are always fresh, delicious, and filling."</p>
+        <p class="review-author">Jamie R.</p>
+        <p class="review-source">TripAdvisor</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="Pupusas are not greasy at all and the people there are so nice." data-es="Las pupusas no son grasosas para nada y la gente ahi es muy amable.">"Pupusas are not greasy at all and the people there are so nice."</p>
+        <p class="review-author">MYITITO</p>
+        <p class="review-source">Google</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="One of the best Doña Azucena's restaurant we have visited, food always tasty." data-es="Uno de los mejores restaurantes Doña Azucena que hemos visitado, comida siempre sabrosa.">"One of the best Doña Azucena's restaurant we have visited, food always tasty."</p>
+        <p class="review-author">J. Molina</p>
+        <p class="review-source">Google</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="Pupusas at $1.50-$2 a piece with fast service." data-es="Pupusas a $1.50-$2 por pieza con servicio rapido.">"Pupusas at $1.50-$2 a piece with fast service."</p>
+        <p class="review-author">Brandon Li</p>
+        <p class="review-source">Google</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="My go to place. The only Salvadoran restaurant in Stafford." data-es="Mi lugar favorito. El unico restaurante salvadoreno en Stafford.">"My go to place. The only Salvadoran restaurant in Stafford."</p>
+        <p class="review-author">P.</p>
+        <p class="review-source">Google</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="Had a great experience and the staff was very attentive." data-es="Tuve una gran experiencia y el personal fue muy atento.">"Had a great experience and the staff was very attentive."</p>
+        <p class="review-author">Angie Vanegas</p>
+        <p class="review-source">Google</p>
+      </div>
+    </div>
+    <div class="review-cta">
+      <p data-en="Love Doña Azucena? Leave us a review and get 10% off your next visit!" data-es="Te gusta Doña Azucena? Dejanos una resena y obtiene 10% de descuento en tu proxima visita!">Love Doña Azucena? Leave us a review and get 10% off your next visit!</p>
+      <a href="https://g.page/r/CfyCiX4PVvfcEB0/review" target="_blank" class="btn-curtido" data-en="Leave a Google Review" data-es="Dejar una Resena en Google">Leave a Google Review</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS & LOCATION -->
+<section class="section section-masa" id="hours">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="Visit Us" data-es="Visitenos">Visit Us</p>
+      <h2 data-en="Hours & Location" data-es="Horario y Ubicacion">Hours & Location</h2>
+    </div>
+    <div class="location-grid">
+      <div>
+        <table class="hours-table">
+          <tr><td data-en="Monday" data-es="Lunes">Monday</td><td>11:00 AM - 9:00 PM</td></tr>
+          <tr><td data-en="Tuesday" data-es="Martes">Tuesday</td><td>11:00 AM - 9:00 PM</td></tr>
+          <tr><td data-en="Wednesday" data-es="Miercoles">Wednesday</td><td>11:00 AM - 9:00 PM</td></tr>
+          <tr><td data-en="Thursday" data-es="Jueves">Thursday</td><td>11:00 AM - 9:00 PM</td></tr>
+          <tr><td data-en="Friday" data-es="Viernes">Friday</td><td>10:00 AM - 10:00 PM</td></tr>
+          <tr><td data-en="Saturday" data-es="Sabado">Saturday</td><td>10:00 AM - 10:00 PM</td></tr>
+          <tr><td data-en="Sunday" data-es="Domingo">Sunday</td><td>10:00 AM - 9:00 PM</td></tr>
+        </table>
+        <div class="location-info" style="margin-top:var(--space-xl)">
+          <a href="tel:+15406592731">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.02l-2.2 2.19z"/></svg>
+            (540) 659-2731
+          </a>
+          <a href="https://maps.google.com/?q=60+Susa+Dr+Stafford+VA+22554" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 019.5 9 2.5 2.5 0 0112 6.5 2.5 2.5 0 0114.5 9a2.5 2.5 0 01-2.5 2.5z"/></svg>
+            60 Susa Dr, Stafford, VA 22554
+          </a>
+        </div>
+      </div>
+      <div>
+        <iframe title="Map showing Doña Azucena location in Stafford VA" src="https://www.openstreetmap.org/export/embed.html?bbox=-77.406,38.448,-77.398,38.454&layer=mapnik&marker=38.450978,-77.4018404" loading="lazy"></iframe>
+        <a href="https://maps.google.com/?q=60+Susa+Dr+Stafford+VA+22554" target="_blank" class="btn-curtido" style="display:inline-block;margin-top:var(--space-md)" data-en="Open in Google Maps" data-es="Abrir en Google Maps">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-white" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="Questions" data-es="Preguntas">Questions</p>
+      <h2 data-en="Frequently Asked" data-es="Preguntas Frecuentes">Frequently Asked</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary data-en="What are pupusas?" data-es="Que son las pupusas?">What are pupusas?</summary>
+        <p data-en="Pupusas are the national dish of El Salvador. They are thick, handmade corn tortillas stuffed with fillings like cheese, beans, pork (chicharron), loroco flower, or a combination (revuelta). They are cooked on a hot comal and served with curtido (a tangy cabbage slaw) and salsa roja." data-es="Las pupusas son el plato nacional de El Salvador. Son tortillas gruesas de maiz hechas a mano, rellenas de queso, frijoles, chicharron, loroco o una combinacion (revuelta). Se cocinan en un comal caliente y se sirven con curtido y salsa roja.">Pupusas are the national dish of El Salvador. They are thick, handmade corn tortillas stuffed with fillings like cheese, beans, pork (chicharron), loroco flower, or a combination (revuelta). They are cooked on a hot comal and served with curtido (a tangy cabbage slaw) and salsa roja.</p>
+      </details>
+      <details>
+        <summary data-en="How much do pupusas cost?" data-es="Cuanto cuestan las pupusas?">How much do pupusas cost?</summary>
+        <p data-en="Pupusas range from $1.50 to $2.00 each depending on the filling. Queso and frijol are $1.50. Revuelta, chicharron, loroco, and jalapeño are $2.00. Most people order 3-4 for a full meal." data-es="Las pupusas van de $1.50 a $2.00 cada una dependiendo del relleno. Queso y frijol son $1.50. Revuelta, chicharron, loroco y jalapeño son $2.00. La mayoria de personas ordena 3-4 para una comida completa.">Pupusas range from $1.50 to $2.00 each depending on the filling. Queso and frijol are $1.50. Revuelta, chicharron, loroco, and jalapeño are $2.00. Most people order 3-4 for a full meal.</p>
+      </details>
+      <details>
+        <summary data-en="Do you offer delivery?" data-es="Ofrecen entrega a domicilio?">Do you offer delivery?</summary>
+        <p data-en="Yes. We offer delivery, takeout, and dine-in. You can call us at (540) 659-2731 to place an order, or find us on delivery platforms. Takeout is available for pickup at 60 Susa Dr." data-es="Si. Ofrecemos entrega, para llevar y comer aqui. Puede llamarnos al (540) 659-2731 para hacer un pedido, o encontrarnos en plataformas de entrega. Para llevar disponible en 60 Susa Dr.">Yes. We offer delivery, takeout, and dine-in. You can call us at (540) 659-2731 to place an order, or find us on delivery platforms. Takeout is available for pickup at 60 Susa Dr.</p>
+      </details>
+      <details>
+        <summary data-en="Is the restaurant kid-friendly?" data-es="El restaurante es amigable para ninos?">Is the restaurant kid-friendly?</summary>
+        <p data-en="Absolutely. We are a family restaurant. Kids love pupusas, plantanos fritos, and our fresh juices. The atmosphere is casual and welcoming for families of all sizes." data-es="Absolutamente. Somos un restaurante familiar. A los ninos les encantan las pupusas, los platanos fritos y nuestros jugos frescos. El ambiente es casual y acogedor para familias de todos los tamanos.">Absolutely. We are a family restaurant. Kids love pupusas, plantanos fritos, and our fresh juices. The atmosphere is casual and welcoming for families of all sizes.</p>
+      </details>
+      <details>
+        <summary data-en="Do you have vegetarian options?" data-es="Tienen opciones vegetarianas?">Do you have vegetarian options?</summary>
+        <p data-en="Yes. Our pupusas de queso, pupusas de frijol, and pupusas de loroco are all vegetarian. We also have plantanos fritos, yuca frita, and several side dishes that are meat-free." data-es="Si. Nuestras pupusas de queso, pupusas de frijol y pupusas de loroco son todas vegetarianas. Tambien tenemos platanos fritos, yuca frita y varios acompanantes sin carne.">Yes. Our pupusas de queso, pupusas de frijol, and pupusas de loroco are all vegetarian. We also have plantanos fritos, yuca frita, and several side dishes that are meat-free.</p>
+      </details>
+      <details>
+        <summary data-en="Are you the same as the other Doña Azucena locations?" data-es="Son lo mismo que las otras ubicaciones de Doña Azucena?">Are you the same as the other Doña Azucena locations?</summary>
+        <p data-en="Yes. Pupuseria Doña Azucena has 7+ locations across Virginia and Maryland. Our Stafford location at 60 Susa Dr serves the same authentic Salvadoran recipes with the same quality standards as every other location." data-es="Si. Pupuseria Doña Azucena tiene 7+ ubicaciones en Virginia y Maryland. Nuestra ubicacion en Stafford en 60 Susa Dr sirve las mismas recetas autenticas salvadorenas con los mismos estandares de calidad que cada otra ubicacion.">Yes. Pupuseria Doña Azucena has 7+ locations across Virginia and Maryland. Our Stafford location at 60 Susa Dr serves the same authentic Salvadoran recipes with the same quality standards as every other location.</p>
+      </details>
+      <details>
+        <summary data-en="What is curtido?" data-es="Que es el curtido?">What is curtido?</summary>
+        <p data-en="Curtido is a lightly fermented cabbage slaw that comes with every order of pupusas. It is made with shredded cabbage, carrots, oregano, and vinegar. Think of it as El Salvador's version of sauerkraut or coleslaw, but tangier and lighter." data-es="El curtido es una ensalada de repollo ligeramente fermentada que viene con cada orden de pupusas. Se hace con repollo rallado, zanahorias, oregano y vinagre. Piense en el como la version salvadorena del chucrut o ensalada de col, pero mas acido y ligero.">Curtido is a lightly fermented cabbage slaw that comes with every order of pupusas. It is made with shredded cabbage, carrots, oregano, and vinegar. Think of it as El Salvador's version of sauerkraut or coleslaw, but tangier and lighter.</p>
+      </details>
+      <details>
+        <summary data-en="Is there parking?" data-es="Hay estacionamiento?">Is there parking?</summary>
+        <p data-en="Yes. We have a free parking lot right outside the restaurant at 60 Susa Dr. Street parking is also available. The restaurant is wheelchair accessible." data-es="Si. Tenemos un estacionamiento gratuito justo afuera del restaurante en 60 Susa Dr. Tambien hay estacionamiento en la calle. El restaurante es accesible para sillas de ruedas.">Yes. We have a free parking lot right outside the restaurant at 60 Susa Dr. Street parking is also available. The restaurant is wheelchair accessible.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="container">
+    <h2 data-en="Stafford's Only Salvadoran Restaurant" data-es="El Unico Restaurante Salvadoreno de Stafford">Stafford's Only Salvadoran Restaurant</h2>
+    <p data-en="Ready to taste authentic pupusas? Come visit us or call to order." data-es="Listo para probar pupusas autenticas? Visitenos o llame para ordenar.">Ready to taste authentic pupusas? Come visit us or call to order.</p>
+    <div class="cta-actions">
+      <a href="tel:+15406592731" class="cta-phone">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.02l-2.2 2.19z"/></svg>
+        (540) 659-2731
+      </a>
+      <a href="https://maps.google.com/?q=60+Susa+Dr+Stafford+VA+22554" target="_blank" class="cta-directions">
+        <svg viewBox="0 0 24 24"><path d="M21.71 11.29l-9-9a1 1 0 00-1.42 0l-9 9a1 1 0 000 1.42l9 9a1 1 0 001.42 0l9-9a1 1 0 000-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 011-1h5V7.5L17.5 12 14 14.5z"/></svg>
+        <span data-en="Get Directions" data-es="Obtener Direcciones">Get Directions</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Doña Azucena</div>
+        <p data-en="Authentic Salvadoran pupuseria serving Stafford, VA. Handmade pupusas, yuca frita, tilapia frita, chicharron, and traditional Salvadoran dishes. Dine-in, takeout, delivery." data-es="Pupuseria salvadorena autentica sirviendo a Stafford, VA. Pupusas hechas a mano, yuca frita, tilapia frita, chicharron, y platos tradicionales salvadorenos. Comer aqui, para llevar, entrega.">Authentic Salvadoran pupuseria serving Stafford, VA. Handmade pupusas, yuca frita, tilapia frita, chicharron, and traditional Salvadoran dishes. Dine-in, takeout, delivery.</p>
+      </div>
+      <div>
+        <h4 data-en="Contact" data-es="Contacto">Contact</h4>
+        <p>60 Susa Dr<br>Stafford, VA 22554</p>
+        <p style="margin-top:var(--space-sm)"><a href="tel:+15406592731">(540) 659-2731</a></p>
+      </div>
+      <div>
+        <h4 data-en="Hours" data-es="Horario">Hours</h4>
+        <p>Mon-Thu: 11AM - 9PM<br>Fri-Sat: 10AM - 10PM<br>Sun: 10AM - 9PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Pupuseria Doña Azucena. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY -->
+<div class="mobile-sticky">
+  <a href="tel:+15406592731" class="sticky-call">
+    <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.02l-2.2 2.19z"/></svg>
+    <span data-en="Call" data-es="Llamar">Call</span>
+  </a>
+  <a href="https://maps.google.com/?q=60+Susa+Dr+Stafford+VA+22554" target="_blank" class="sticky-dir">
+    <svg viewBox="0 0 24 24"><path d="M21.71 11.29l-9-9a1 1 0 00-1.42 0l-9 9a1 1 0 000 1.42l9 9a1 1 0 001.42 0l9-9a1 1 0 000-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 011-1h5V7.5L17.5 12 14 14.5z"/></svg>
+    <span data-en="Directions" data-es="Direcciones">Directions</span>
+  </a>
+</div>
+
+<!-- LANGUAGE TOGGLE -->
+<button class="lang-toggle" id="langToggle" aria-label="Switch language to Spanish" aria-pressed="false">ES / EN</button>
+
+<!-- POPUPS -->
+<div class="popup-overlay" id="exitPopup">
+  <div class="popup">
+    <button class="popup-close" onclick="this.parentElement.parentElement.classList.remove('active')">&times;</button>
+    <h3 data-en="Before You Go..." data-es="Antes de Irte...">Before You Go...</h3>
+    <p data-en="Mention this site when you visit and get 10% off your first order!" data-es="Menciona este sitio cuando nos visites y obtiene 10% de descuento en tu primer pedido!">Mention this site when you visit and get 10% off your first order!</p>
+    <a href="tel:+15406592731" class="btn-curtido" data-en="Call to Order" data-es="Llamar para Ordenar">Call to Order</a>
+  </div>
+</div>
+
+<div class="popup-overlay" id="scrollPopup">
+  <div class="popup">
+    <button class="popup-close" onclick="this.parentElement.parentElement.classList.remove('active')">&times;</button>
+    <h3 data-en="People Love Doña Azucena" data-es="A la Gente le Encanta Doña Azucena">People Love Doña Azucena</h3>
+    <p data-en="475+ Google reviews. Stafford's only Salvadoran restaurant." data-es="475+ resenas en Google. El unico restaurante salvadoreno de Stafford.">475+ Google reviews. Stafford's only Salvadoran restaurant.</p>
+    <a href="tel:+15406592731" class="btn-curtido" data-en="Call Now" data-es="Llamar Ahora">Call Now</a>
+  </div>
+</div>
+
+<div class="popup-overlay" id="timedPopup">
+  <div class="popup">
+    <button class="popup-close" onclick="this.parentElement.parentElement.classList.remove('active')">&times;</button>
+    <h3 data-en="Craving Pupusas?" data-es="Antojo de Pupusas?">Craving Pupusas?</h3>
+    <p data-en="Fresh, handmade, and only $1.50 each. Call us or stop by." data-es="Frescas, hechas a mano, y solo $1.50 cada una. Llamenos o pase por aqui.">Fresh, handmade, and only $1.50 each. Call us or stop by.</p>
+    <a href="tel:+15406592731" class="btn-curtido" data-en="Call (540) 659-2731" data-es="Llamar (540) 659-2731">Call (540) 659-2731</a>
+  </div>
+</div>
+
+<script>
+// Canvas hero video renderer
+(function(){
+  var c = document.getElementById('hero-canvas');
+  if(!c) return;
+  var ctx = c.getContext('2d');
+  var v = document.createElement('video');
+  v.muted = true;
+  v.loop = true;
+  v.playsInline = true;
+  v.preload = 'auto';
+  v.src = window.innerWidth < 768 ? 'hero-mobile.mp4' : 'hero.mp4';
+  function resize(){ c.width = c.parentElement.offsetWidth; c.height = c.parentElement.offsetHeight; }
+  function draw(){
+    if(v.readyState >= 2){
+      var vr = v.videoWidth / v.videoHeight;
+      var cr = c.width / c.height;
+      var sw, sh, sx, sy;
+      if(cr > vr){ sw = v.videoWidth; sh = sw / cr; sx = 0; sy = (v.videoHeight - sh) / 2; }
+      else { sh = v.videoHeight; sw = sh * cr; sy = 0; sx = (v.videoWidth - sw) / 2; }
+      ctx.drawImage(v, sx, sy, sw, sh, 0, 0, c.width, c.height);
+    }
+    requestAnimationFrame(draw);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  v.play().catch(function(){});
+  draw();
+})();
+
+// Nav scroll
+window.addEventListener('scroll', function(){
+  document.querySelector('nav').classList.toggle('scrolled', window.scrollY > 100);
+});
+
+// Menu tabs
+document.querySelectorAll('.menu-tab').forEach(function(tab){
+  tab.addEventListener('click', function(){
+    document.querySelectorAll('.menu-tab').forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+    document.querySelectorAll('.menu-panel').forEach(function(p){ p.classList.remove('active'); });
+    this.classList.add('active');
+    this.setAttribute('aria-selected','true');
+    document.getElementById(this.dataset.tab).classList.add('active');
+  });
+});
+
+// Timeline scroll animation
+(function(){
+  var tl = document.getElementById('timeline');
+  if(!tl) return;
+  var line = tl.querySelector('.timeline-line');
+  var steps = tl.querySelectorAll('.timeline-step');
+  window.addEventListener('scroll', function(){
+    var rect = tl.getBoundingClientRect();
+    var top = rect.top;
+    var h = rect.height;
+    var vh = window.innerHeight;
+    var progress = Math.max(0, Math.min(1, (vh - top) / (vh + h)));
+    line.style.height = (progress * h) + 'px';
+    steps.forEach(function(step){
+      var sr = step.getBoundingClientRect();
+      step.classList.toggle('active', sr.top < vh * 0.7);
+    });
+  });
+})();
+
+// Hours highlight today
+(function(){
+  var days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var today = days[new Date().getDay()];
+  document.querySelectorAll('.hours-table tr').forEach(function(row){
+    if(row.querySelector('td') && row.querySelector('td').textContent.trim() === today){
+      row.classList.add('today');
+    }
+  });
+})();
+
+// Language toggle
+(function(){
+  var isSpanish = false;
+  var btn = document.getElementById('langToggle');
+  btn.addEventListener('click', function(){
+    isSpanish = !isSpanish;
+    var attr = isSpanish ? 'data-es' : 'data-en';
+    document.querySelectorAll('[data-en]').forEach(function(el){
+      var val = el.getAttribute(attr);
+      if(val) el.textContent = val;
+    });
+    document.documentElement.lang = isSpanish ? 'es' : 'en';
+    btn.setAttribute('aria-pressed', isSpanish ? 'true' : 'false');
+    btn.setAttribute('aria-label', isSpanish ? 'Switch language to English' : 'Switch language to Spanish');
+  });
+})();
+
+// Popups
+(function(){
+  var exitShown = false, scrollShown = false, timedShown = false;
+  document.addEventListener('mouseleave', function(e){
+    if(e.clientY < 0 && !exitShown){ exitShown = true; document.getElementById('exitPopup').classList.add('active'); }
+  });
+  window.addEventListener('scroll', function(){
+    if(!scrollShown && window.scrollY > document.body.scrollHeight * 0.6){
+      scrollShown = true; document.getElementById('scrollPopup').classList.add('active');
+    }
+  });
+  setTimeout(function(){ if(!timedShown){ timedShown = true; document.getElementById('timedPopup').classList.add('active'); } }, 30000);
+  document.querySelectorAll('.popup-overlay').forEach(function(o){
+    o.addEventListener('click', function(e){ if(e.target === o) o.classList.remove('active'); });
+  });
+})();
+</script>
+
+</body>
+</html>
